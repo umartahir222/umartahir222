@@ -14,3 +14,7 @@ I'm currently building my skills through hands-on projects, exploring machine le
 - **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
 - **Machine Learning:** Scikit-learn
 - **Tools:** Git, GitHub, Jupyter Notebook
+
+## Projects
+
+- [Car Price Prediction](https://github.com/umartahir222/car-price-prediction) — Predicting used car prices using Linear Regression, Ridge Regression, and Lasso Regression.
