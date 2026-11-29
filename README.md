@@ -7,3 +7,10 @@ I'm currently building my skills through hands-on projects, exploring machine le
 - Currently learning: Machine Learning and Generative AI
 - Interested in: Data Science, Machine Learning, and AI
 - Working on: Machine learning projects and building my portfolio
+
+## Skills & Technologies
+
+- **Languages:** Python, JavaScript
+- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Tools:** Git, GitHub, Jupyter Notebook
