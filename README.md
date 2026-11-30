@@ -18,3 +18,7 @@ I'm currently building my skills through hands-on projects, exploring machine le
 ## Projects
 
 - [Car Price Prediction](https://github.com/umartahir222/car-price-prediction) — Predicting used car prices using Linear Regression, Ridge Regression, and Lasso Regression.
+
+- [Telco Customer Churn Prediction](https://github.com/umartahir222/telco-customer-churn) — Exploring customer churn patterns and building classification models.
+
+- [Adult Income Prediction](https://github.com/umartahir222/adult-income-prediction) — Predicting income categories using KNN and Random Forest classification models.
